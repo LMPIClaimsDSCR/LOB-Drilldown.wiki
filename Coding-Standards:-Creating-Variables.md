@@ -22,6 +22,18 @@ __A__ | Because they save space and are faster to type
 __Q__ | How come no one posting VBA solutions use shortcuts?  
 __A__ | Because they are old farts who get stuck in conventions or try anything new or read.
 
+When declaring variables, please __do not__ do this.
+
+Dim i As Long  
+Dim j As Long  
+Dim k As Long  
+Dim r As Long  
+Dim s As Long  
+
+__Do this instead__ - it is so much easier to read and write, and takes up a lot less space.
+
+__Dim i&, j&, k&, r&, s&__
+
 We use types because they are efficient memory containers for the kind of data that you pass to it. If you do not declare the type of a variable, it will be a Variant and not be memory-efficient. Memory is measured in # of bits or bytes. A byte is a series of 8 bits. A bit is an on/off switch.
 This is what a byte looks like with all 8 bits off | __00000000__  
 This is what a byte looks like with all 8 bits on  | __11111111__  
