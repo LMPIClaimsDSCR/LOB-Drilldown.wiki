@@ -5,6 +5,8 @@ Here are the classes that compose the entire existence of IC Drilldown.
 * Drilldown_Trend_Graph
 * Summary_Page
 * Summary_Tile
+* (planned) Manager_Select_List
+* (planned) Filter_Slicer
 * (planned) Data_Management
 * (planned) Scorecard
 
