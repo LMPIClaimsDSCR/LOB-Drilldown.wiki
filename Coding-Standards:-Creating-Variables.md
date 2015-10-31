@@ -1,0 +1,49 @@
+Hello. Here you will learn how to declare all types of variables used in IC-Drilldown code.  
+
+Here are the variable types, how to declare then, used and what they are used for  
+
+type| declaration | usage
+:-- | :-- | :--
+string | myVar$ | a chain of ascii characters, typically a name, word, phrase, label, filepath, etc.
+boolean | myVar As Boolean | True or False, used for logical indicators
+double| myVar# | a discreet number, with 15 digits of precision. Typically used for representing results of calculations, pixel positions on the screen, factors and multipliers. Used when long is not big enough
+byte | myVar As Byte | a quantized number, that you for sure know will be small, typical for counters
+integer | myVar% | a quantized number, typically used for counting or for representing a size or bound
+variant | myVar As Variant | a not-type. It takes anything, so use this only for results you don't know what will be, and special array structures.
+
+__Some FAQ you may have so far.__
+
+__Q__ | Why do some types have a shortcut for declaration and others do not?   
+__A__ | VBA enables to have shortcut in declaration for those types only.  
+
+__Q__ | Why use declaration shortcuts?  
+__A__ | Because they save space and are faster to type  
+
+__Q__ | How come no one posting VBA solutions use shortcuts?  
+__A__ | Because they are old farts who get stuck in conventions or try anything new or read.
+
+We use types because they are efficient memory containers for the kind of data that you pass to it. If you do not declare the type of a variable, it will be a Variant and not be memory-efficient. Memory is measured in # of Bytes. A Byte is a series of 8 on-off switches.  
+This is what a byte looks like with all 8 off | __00000000__  
+This is what a byte looks like with all 8 on  | __11111111__  
+For numerics, each slot being on is equivalent to summing 2 to the power of the switch position (base 0) to the total. For example: __11111111 = 1+2+4+8+16+32+64+128 = 255__ and also __00000000 = 0+0+0+0+0+0+0+0 = 0__
+
+Here is the memory usage of each type, and the limitations of assigning data to them.
+
+type| bytes | limitations
+:-- | :-- | :--
+string | 1 per char | < 2 billion characters. The longest strings used in IC Drilldown are SQL scripts.
+boolean | 2 | True or False, or results of numeric comparisons
+double| 8 | we're not doing chemistry or astronomy calculations, so stay between -1E100 and 1E100 please
+byte | 1 | 0 to 255 (2^0+2^1+...+2^7), hence the explanation in above paragraph
+integer | 4 | -2,147,483,648 to 2,147,483,647 (2^0+2^1+...+2^30)
+variant | 16-22+ | no limit
+
+Read this if you see another VBA data type you have a question about  
+https://msdn.microsoft.com/en-us/library/aa263420%28v=vs.60%29.aspx  
+You can see maybe why some of those are not needed for this dashboard. 
+
+As you can see, avoid strings and variants if you don't need to use them. All of LM uses laptops with bottlenecked physical memory. If we limit memory requirements with good coding of data structures, we will get less swaps to page memory, better performance, and happier users.
+
+
+
+
