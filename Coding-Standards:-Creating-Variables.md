@@ -57,21 +57,21 @@ As you can see, avoid strings and variants if you don't need to use them. All of
 
 **SOME CUSTOMS, GOOD AND BAD**
 
-* **BAD** - When searching for solutions online, often you will see the type name in the variable like below, as a reminder of what type it is when reusing it while building the method.
+* **BAD** - When searching for solutions online, often you will see the type name in the variable like below, as a reminder of what type it is when reusing it while building the method.  
   Dim lngMyVar as Long  
 This is not done in this project, because it is redundant and takes up space. The type of the variable should be apparent by its own declaration. Please do this instead:  
-  Dim MyVar&
+  Dim MyVar&  
 
-* **BAD** - Avoid using Byte unless absolutely clear its bounds will not exceed the limit. Also avoid using Byte when needing to perform math operations with it other than +1.
+* **BAD** - Avoid using Byte unless absolutely clear its bounds will not exceed the limit. Also avoid using Byte when needing to perform math operations with it other than +1.  
 
-* **GOOD** - When declaring counters or bounds, use very short words or letters. A counter for rows and columns can be declared as R and C respectively. Indexes through arrays can be declared as i, j, k, etc. Stored bounds for arrays can be declared as LB and UB. When looping through chart series points, use P, pt, or Pts. In general, use variables that make sense for representing these values.
+* **GOOD** - When declaring counters or bounds, use very short words or letters. A counter for rows and columns can be declared as R and C respectively. Indexes through arrays can be declared as i, j, k, etc. Stored bounds for arrays can be declared as LB and UB. When looping through chart series points, use P, pt, or Pts. In general, use variables that make sense for representing these values.  
 
-* **GOOD** - When declaring references to objects, use a generic name that reflects what is being defined, without duplicating the spelling of the type. Examples are as follows: 
-  Dim Anchor as Range
-  Dim ser as Series
-  Dim cht as Chart
-  Dim Tile as Summary_Tile
-  Dim Axs as Axis
+* **GOOD** - When declaring references to objects, use a generic name that reflects what is being defined, without duplicating the spelling of the type. Examples are as follows:  
+  Dim Anchor as Range  
+  Dim ser as Series  
+  Dim cht as Chart  
+  Dim Tile as Summary_Tile  
+  Dim Axs as Axis  
 
 The bottom line is, keep the variable name short and sweet.
 
