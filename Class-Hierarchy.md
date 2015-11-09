@@ -8,6 +8,7 @@ Here are the classes that compose the entire existence of IC Drilldown.
 * (planned) Manager_Select_List
 * (planned) Filter_Slicer
 * (planned) Data_Management
+* (planned) Data_Connection
 * (planned) Scorecard
 
 Each class is a virtual blueprint of a high-level object in the dashboard. These blueprints contain the operational behavior (methods) and properties. It's the DNA.
