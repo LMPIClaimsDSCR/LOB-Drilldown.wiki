@@ -72,8 +72,9 @@ This is not done in this project, because it is redundant and takes up space. Th
   Dim j&  
   Dim k&  
 
-* **GOOD** - Chain simple declarations on the same line:    
+* **GOOD** - Chain simple declarations on the same line, or those which can be grouped:    
   Dim R&, C as byte, Dim i&, Dim j&, Dim k&  
+  Dim ser as Series, cht as Chart, sht as Worksheet  
 
 * **GOOD** - When declaring counters or bounds, use very short words or letters. A counter for rows and columns can be declared as R and C respectively. Indexes through arrays can be declared as i, j, k, etc. Stored bounds for arrays can be declared as LB and UB. When looping through chart series points, use P, pt, or Pts. In general, use variables that make sense for representing these values.  
 
