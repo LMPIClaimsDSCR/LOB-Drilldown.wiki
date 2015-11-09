@@ -55,6 +55,15 @@ There are some data types not listed here, mainly because they are not needed/us
 
 As you can see, avoid strings and variants if you don't need to use them. All of LM uses laptops with bottlenecked physical memory. If we limit memory requirements with good coding of data structures, we will get less swaps to page memory, better performance, and happier users.
 
+**SOME CUSTOMS, GOOD AND BAD**
 
+* **BAD** - When searching for solutions online, often you will see the type name in the variable like below, as a reminder of what type it is when reusing it while building the method.
+Dim lngMyVar as Long  
+This is not done in this project, because it is redundant and takes up space. The type of the variable should be apparent by its own declaration. Please do this instead:  
+Dim MyVar&
+
+* **BAD** - Avoid using Byte unless absolutely clear its bounds will not exceed the limit. Also avoid using Byte when needing to perform math operations with it other than +1.
+
+* **GOOD** - When declaring counters, use very short words or letters. A counter for rows and columns can be declared as R and C respectively. Indexes through arrays can be declared as i, j, k, etc.
 
 
