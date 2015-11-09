@@ -64,6 +64,17 @@ This is not done in this project, because it is redundant and takes up space. Th
 
 * **BAD** - Avoid using Byte unless absolutely clear its bounds will not exceed the limit. Also avoid using Byte when needing to perform math operations with it other than +1.  
 
+
+* **BAD** - Do not use multiple lines for multiple declarations when you don't have to:    
+  Dim R&  
+  Dim C as byte  
+  Dim i&  
+  Dim j&  
+  Dim k&  
+
+* **GOOD** - Chain simple declarations on the same line:    
+  Dim R&, C as byte, Dim i&, Dim j&, Dim k&  
+
 * **GOOD** - When declaring counters or bounds, use very short words or letters. A counter for rows and columns can be declared as R and C respectively. Indexes through arrays can be declared as i, j, k, etc. Stored bounds for arrays can be declared as LB and UB. When looping through chart series points, use P, pt, or Pts. In general, use variables that make sense for representing these values.  
 
 * **GOOD** - When declaring references to objects, use a generic name that reflects what is being defined, without duplicating the spelling of the type. Examples are as follows:  
